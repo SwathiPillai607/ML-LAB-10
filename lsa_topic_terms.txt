@@ -1,0 +1,7 @@
+Top 10 terms for 5 topics (Components=200):
+
+Topic 1: car, people, like, just, space, don, think, know, good, new
+Topic 2: car, cars, engine, dealer, ford, oil, good, miles, price, drive
+Topic 3: space, car, shuttle, nasa, launch, orbit, mission, engine, thanks, satellite
+Topic 4: men, homosexual, gay, sex, sexual, homosexuals, partners, male, cramer, promiscuous
+Topic 5: insurance, health, car, private, space, thanks, tax, government, mail, care

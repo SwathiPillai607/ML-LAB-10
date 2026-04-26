@@ -1,0 +1,4 @@
+components,explained_variance,silhouette_score
+50,0.1233,0.092
+100,0.1975,0.0626
+200,0.3141,0.0396
